@@ -1,1 +1,23 @@
+# Antigravity agent configuration
 .antigravitycli
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+.env
+.env.local
+
+# Python caches and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS-specific files (Mac)
+.DS_Store
+
+# Temporary scratch files
+temp.py
